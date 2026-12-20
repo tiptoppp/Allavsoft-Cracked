@@ -1,4 +1,4 @@
-## ALLAVSOFT CRACKED
+## ALLAVSOFT
 
 Licence Name: **Write what you want**
 
