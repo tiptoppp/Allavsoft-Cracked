@@ -1,4 +1,4 @@
-## ALLAVSOFT
+## Allavsoft
 
 Licence Name: **Write what you want**
 
